@@ -1,0 +1,13 @@
+.auth-logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.mpc-logo-image {
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  display: block;
+}

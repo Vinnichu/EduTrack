@@ -1,0 +1,6 @@
+{
+  "name": "MPC EduTrack - Student & Faculty Portal",
+  "description": "Enterprise-grade academic management portal for Marikina Polytechnic College featuring secure JWT authentication, bcrypt password hashing, SQLite relational backend, Python lab runner, and backend architecture explorer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
