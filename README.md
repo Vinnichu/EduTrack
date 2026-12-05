@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MPC EduTrack - Student & Faculty Portal
 
 React + Express + SQLite academic portal (JWT auth, bcrypt, quizzes, Python lab).
@@ -25,3 +26,6 @@ NODE_ENV=production npm start     # Windows: set NODE_ENV=production && npm star
 ## Useful commands
 
 `npm run db:status`, `npm run db:users`, `npm run db:backup`, `npm run db:demo`
+=======
+# EduTrack
+>>>>>>> 1f2f603ea0cd579de5c555f5073542fd1996b804
